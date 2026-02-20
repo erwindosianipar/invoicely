@@ -1,6 +1,6 @@
-import type { FontSource$1 as PdfFont } from "@react-pdf/font";
+import type { FontSource } from "@react-pdf/font";
 
-export const GOOGLE_SANS_FONT: PdfFont[] = [
+export const GOOGLE_SANS_FONT: FontSource[] = [
   {
     src: "/fonts/google-sans/GoogleSans-Regular.ttf",
     fontWeight: "normal",
@@ -19,7 +19,7 @@ export const GOOGLE_SANS_FONT: PdfFont[] = [
   },
 ];
 
-export const JETBRAINS_MONO_FONT: PdfFont[] = [
+export const JETBRAINS_MONO_FONT: FontSource[] = [
   {
     src: "/fonts/jetbrains/JetBrainsMono-Regular.ttf",
     fontWeight: "normal",
