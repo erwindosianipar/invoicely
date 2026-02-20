@@ -1,0 +1,36 @@
+/* Default Global Font will be Google Sans */
+
+html,
+body {
+  font-family: var(--font-google-sans);
+}
+
+/* JetBrains Mono */
+.jetbrains-mono {
+  font-family: var(--font-jetbrains-mono);
+}
+
+/* Legacy class aliases - all map to Google Sans */
+.geist-mono {
+  font-family: var(--font-jetbrains-mono);
+}
+
+.geist-sans {
+  font-family: var(--font-google-sans);
+}
+
+.instrument-serif {
+  font-family: var(--font-google-sans);
+}
+
+.instrument-sans {
+  font-family: var(--font-google-sans);
+}
+
+.urbanist {
+  font-family: var(--font-google-sans);
+}
+
+.bricolage-grotesque {
+  font-family: var(--font-google-sans);
+}

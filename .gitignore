@@ -4,6 +4,7 @@
 node_modules
 .pnp
 .pnp.js
+.pnp.*
 
 # Yarn 2+
 .yarn/*
@@ -12,35 +13,34 @@ node_modules
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
-.pnp.*
 
 # Local env files
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env*
 
 # Testing
 coverage
 
-# Turbo
-.turbo
-
 # Vercel
 .vercel
 
-# Build Outputs
+# Next.js
 .next/
 out/
+next-env.d.ts
+
+# Build Outputs
 build
 dist
-
 
 # Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+.pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
 
 # Misc
 .DS_Store

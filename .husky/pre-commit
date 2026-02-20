@@ -1,4 +1,4 @@
 #!/bin/sh
 
-turbo run lint -- --fix
+next lint --fix
 yarn format

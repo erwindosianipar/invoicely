@@ -1,0 +1,21 @@
+{
+  "name": "Invoicely",
+  "short_name": "Invoicely",
+  "description": "Create beautiful and professional invoices",
+  "icons": [
+    {
+      "src": "/official/invoicely-logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/official/invoicely-logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
